@@ -1,0 +1,324 @@
+[
+  {
+    "text": "The customer was pleased with the assistance received online and over the phone.",
+    "sentiment": "Positive",
+    "themes": [
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The item did not work and the customer suspected a defect.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer had paid more than three weeks earlier and was still waiting for delivery information.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer expressed satisfaction with the purchase.",
+    "sentiment": "Positive",
+    "themes": [
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer praised both the product and the quick delivery.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer recommended the product and found it easy to assemble.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The promised delivery was missed, and the customer had not received an explanation.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer expected embroidery rather than the stitched fabric they received.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer liked the gold-colored item but was disappointed with the silver-colored one after washing and using it.",
+    "sentiment": "Neutral",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer found the listing title potentially misleading about whether the item was genuine.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The order had a delivery problem, but the customer appreciated the team’s efforts to resolve it.",
+    "sentiment": "Neutral",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer found the item practical for cleaning.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "After several unsuccessful attempts to contact support about delivery, the customer asked for a refund.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "Incorrect components prevented assembly, and the customer requested a solution.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy",
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer praised the service and reported arrival ahead of schedule.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer was pleased with the entire purchasing and delivery experience.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The item arrived early, and the customer liked the material.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The faucet met the customer’s expectations.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The expected delivery date had passed, and the customer wanted an update.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer was impressed with product quality.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The backpack was too small for books, so the customer requested a return and refund.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "An item was missing, and the customer was concerned about the lack of a response.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The mirror arrived damaged, and the customer wanted return instructions.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer reported that the purchase had not arrived.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer reported poor quality and a broken carrying case.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer praised the company’s attention to consumers.",
+    "sentiment": "Positive",
+    "themes": [
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer received an entirely different product from the one ordered.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "Only the base of a two-part kit arrived; the customer was missing the main item.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer complained that the promised delivery deadline was not met.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer ordered two kits but received only one.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer described the purchase experience as satisfactory.",
+    "sentiment": "Positive",
+    "themes": [
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The item differed from its listing photo but served the same purpose.",
+    "sentiment": "Neutral",
+    "themes": [
+      "Order accuracy",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer considered the purchase good value for money.",
+    "sentiment": "Positive",
+    "themes": [
+      "Price & value"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "text": "The customer was pleased that the sealed item arrived on time.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  }
+]

@@ -1,0 +1,623 @@
+{
+  "overview": {
+    "orders": 96470,
+    "unique_orders": 96470,
+    "unique_customers": 93350,
+    "missing_order_ids": 0,
+    "missing_customer_ids": 0,
+    "late_orders": 7826,
+    "on_time_orders": 88644,
+    "invalid_or_missing_late_labels": 0,
+    "late_rate_percent": 8.112366538820359,
+    "status_counts": {
+      "delivered": 96470
+    },
+    "average_delivery_days": 12.558217098051976,
+    "total_product_sales": 13220248.93,
+    "average_order_value": 137.0400013475692,
+    "rated_orders": 95824,
+    "average_rating": 4.156157817109145,
+    "matches_main_report_counts": true
+  },
+  "routes": [
+    {
+      "Origin_Region": "Southeast",
+      "Destination_Region": "Southeast",
+      "Total_Orders": 54880.0,
+      "Late_Orders": 4283.0,
+      "Late_Rate": 7.8,
+      "Average_Estimated_Days": 20.6,
+      "Average_Delivery_Days": 10.4,
+      "Average_Freight": 18.54,
+      "Average_Review": 4.19,
+      "Negative_Review_Rate": 12.01
+    },
+    {
+      "Origin_Region": "Southeast",
+      "Destination_Region": "South",
+      "Total_Orders": 10208.0,
+      "Late_Orders": 773.0,
+      "Late_Rate": 7.57,
+      "Average_Estimated_Days": 27.38,
+      "Average_Delivery_Days": 14.96,
+      "Average_Freight": 24.37,
+      "Average_Review": 4.15,
+      "Negative_Review_Rate": 12.45
+    },
+    {
+      "Origin_Region": "South",
+      "Destination_Region": "Southeast",
+      "Total_Orders": 8018.0,
+      "Late_Orders": 459.0,
+      "Late_Rate": 5.72,
+      "Average_Estimated_Days": 27.37,
+      "Average_Delivery_Days": 12.99,
+      "Average_Freight": 25.21,
+      "Average_Review": 4.21,
+      "Negative_Review_Rate": 11.63
+    },
+    {
+      "Origin_Region": "Southeast",
+      "Destination_Region": "Northeast",
+      "Total_Orders": 7441.0,
+      "Late_Orders": 1078.0,
+      "Late_Rate": 14.49,
+      "Average_Estimated_Days": 30.74,
+      "Average_Delivery_Days": 20.16,
+      "Average_Freight": 34.82,
+      "Average_Review": 3.98,
+      "Negative_Review_Rate": 16.51
+    },
+    {
+      "Origin_Region": "Southeast",
+      "Destination_Region": "Central-West",
+      "Total_Orders": 4516.0,
+      "Late_Orders": 387.0,
+      "Late_Rate": 8.57,
+      "Average_Estimated_Days": 26.54,
+      "Average_Delivery_Days": 15.26,
+      "Average_Freight": 24.99,
+      "Average_Review": 4.12,
+      "Negative_Review_Rate": 13.24
+    },
+    {
+      "Origin_Region": "South",
+      "Destination_Region": "South",
+      "Total_Orders": 2988.0,
+      "Late_Orders": 151.0,
+      "Late_Rate": 5.05,
+      "Average_Estimated_Days": 22.69,
+      "Average_Delivery_Days": 10.71,
+      "Average_Freight": 21.39,
+      "Average_Review": 4.39,
+      "Negative_Review_Rate": 7.76
+    },
+    {
+      "Origin_Region": "Southeast",
+      "Destination_Region": "North",
+      "Total_Orders": 1468.0,
+      "Late_Orders": 153.0,
+      "Late_Rate": 10.42,
+      "Average_Estimated_Days": 37.1,
+      "Average_Delivery_Days": 22.63,
+      "Average_Freight": 39.47,
+      "Average_Review": 4.04,
+      "Negative_Review_Rate": 14.6
+    },
+    {
+      "Origin_Region": "Central-West",
+      "Destination_Region": "Southeast",
+      "Total_Orders": 870.0,
+      "Late_Orders": 34.0,
+      "Late_Rate": 3.91,
+      "Average_Estimated_Days": 25.77,
+      "Average_Delivery_Days": 11.58,
+      "Average_Freight": 23.62,
+      "Average_Review": 4.22,
+      "Negative_Review_Rate": 11.29
+    },
+    {
+      "Origin_Region": "South",
+      "Destination_Region": "Northeast",
+      "Total_Orders": 826.0,
+      "Late_Orders": 128.0,
+      "Late_Rate": 15.5,
+      "Average_Estimated_Days": 32.71,
+      "Average_Delivery_Days": 22.08,
+      "Average_Freight": 50.78,
+      "Average_Review": 3.88,
+      "Negative_Review_Rate": 18.78
+    },
+    {
+      "Origin_Region": "Northeast",
+      "Destination_Region": "Southeast",
+      "Total_Orders": 782.0,
+      "Late_Orders": 66.0,
+      "Late_Rate": 8.44,
+      "Average_Estimated_Days": 27.29,
+      "Average_Delivery_Days": 13.78,
+      "Average_Freight": 35.25,
+      "Average_Review": 4.17,
+      "Negative_Review_Rate": 12.36
+    },
+    {
+      "Origin_Region": "South",
+      "Destination_Region": "Central-West",
+      "Total_Orders": 631.0,
+      "Late_Orders": 27.0,
+      "Late_Rate": 4.28,
+      "Average_Estimated_Days": 29.4,
+      "Average_Delivery_Days": 15.14,
+      "Average_Freight": 37.02,
+      "Average_Review": 4.26,
+      "Negative_Review_Rate": 10.4
+    },
+    {
+      "Origin_Region": "Northeast",
+      "Destination_Region": "Northeast",
+      "Total_Orders": 428.0,
+      "Late_Orders": 49.0,
+      "Late_Rate": 11.45,
+      "Average_Estimated_Days": 25.02,
+      "Average_Delivery_Days": 14.08,
+      "Average_Freight": 22.82,
+      "Average_Review": 4.3,
+      "Negative_Review_Rate": 10.33
+    },
+    {
+      "Origin_Region": "Central-West",
+      "Destination_Region": "Central-West",
+      "Total_Orders": 202.0,
+      "Late_Orders": 8.0,
+      "Late_Rate": 3.96,
+      "Average_Estimated_Days": 19.59,
+      "Average_Delivery_Days": 8.94,
+      "Average_Freight": 17.3,
+      "Average_Review": 4.38,
+      "Negative_Review_Rate": 7.43
+    },
+    {
+      "Origin_Region": "South",
+      "Destination_Region": "North",
+      "Total_Orders": 197.0,
+      "Late_Orders": 14.0,
+      "Late_Rate": 7.11,
+      "Average_Estimated_Days": 40.4,
+      "Average_Delivery_Days": 22.53,
+      "Average_Freight": 51.37,
+      "Average_Review": 4.05,
+      "Negative_Review_Rate": 14.8
+    },
+    {
+      "Origin_Region": "Central-West",
+      "Destination_Region": "Northeast",
+      "Total_Orders": 169.0,
+      "Late_Orders": 22.0,
+      "Late_Rate": 13.02,
+      "Average_Estimated_Days": 30.06,
+      "Average_Delivery_Days": 19.85,
+      "Average_Freight": 33.66,
+      "Average_Review": 3.98,
+      "Negative_Review_Rate": 16.67
+    },
+    {
+      "Origin_Region": "Northeast",
+      "Destination_Region": "South",
+      "Total_Orders": 138.0,
+      "Late_Orders": 21.0,
+      "Late_Rate": 15.22,
+      "Average_Estimated_Days": 30.68,
+      "Average_Delivery_Days": 18.11,
+      "Average_Freight": 50.61,
+      "Average_Review": 4.18,
+      "Negative_Review_Rate": 11.03
+    },
+    {
+      "Origin_Region": "Central-West",
+      "Destination_Region": "South",
+      "Total_Orders": 121.0,
+      "Late_Orders": 10.0,
+      "Late_Rate": 8.26,
+      "Average_Estimated_Days": 28.62,
+      "Average_Delivery_Days": 16.18,
+      "Average_Freight": 33.54,
+      "Average_Review": 4.27,
+      "Negative_Review_Rate": 9.09
+    },
+    {
+      "Origin_Region": "Northeast",
+      "Destination_Region": "Central-West",
+      "Total_Orders": 119.0,
+      "Late_Orders": 13.0,
+      "Late_Rate": 10.92,
+      "Average_Estimated_Days": 28.15,
+      "Average_Delivery_Days": 15.86,
+      "Average_Freight": 33.71,
+      "Average_Review": 4.17,
+      "Negative_Review_Rate": 10.92
+    },
+    {
+      "Origin_Region": "Northeast",
+      "Destination_Region": "North",
+      "Total_Orders": 45.0,
+      "Late_Orders": 6.0,
+      "Late_Rate": 13.33,
+      "Average_Estimated_Days": 39.69,
+      "Average_Delivery_Days": 26.58,
+      "Average_Freight": 50.7,
+      "Average_Review": 3.58,
+      "Negative_Review_Rate": 28.89
+    },
+    {
+      "Origin_Region": "Central-West",
+      "Destination_Region": "North",
+      "Total_Orders": 42.0,
+      "Late_Orders": 2.0,
+      "Late_Rate": 4.76,
+      "Average_Estimated_Days": 34.63,
+      "Average_Delivery_Days": 18.85,
+      "Average_Freight": 29.16,
+      "Average_Review": 4.38,
+      "Negative_Review_Rate": 9.52
+    },
+    {
+      "Origin_Region": "North",
+      "Destination_Region": "Southeast",
+      "Total_Orders": 17.0,
+      "Late_Orders": 1.0,
+      "Late_Rate": 5.88,
+      "Average_Estimated_Days": 33.88,
+      "Average_Delivery_Days": 16.76,
+      "Average_Freight": 36.85,
+      "Average_Review": 4.06,
+      "Negative_Review_Rate": 17.65
+    },
+    {
+      "Origin_Region": "North",
+      "Destination_Region": "Northeast",
+      "Total_Orders": 4.0,
+      "Late_Orders": 2.0,
+      "Late_Rate": 50.0,
+      "Average_Estimated_Days": 41.95,
+      "Average_Delivery_Days": 43.05,
+      "Average_Freight": 46.41,
+      "Average_Review": 3.75,
+      "Negative_Review_Rate": 25.0
+    },
+    {
+      "Origin_Region": "North",
+      "Destination_Region": "South",
+      "Total_Orders": 3.0,
+      "Late_Orders": 0.0,
+      "Late_Rate": 0.0,
+      "Average_Estimated_Days": 27.65,
+      "Average_Delivery_Days": 11.07,
+      "Average_Freight": 40.77,
+      "Average_Review": 2.67,
+      "Negative_Review_Rate": 66.67
+    }
+  ],
+  "model": [
+    {
+      "Dataset": "Validation",
+      "Method": "State Rule",
+      "Contact_Budget": 1000.0,
+      "TP": 188.0,
+      "FP": 812.0,
+      "FN": 2054.0,
+      "TN": 16240.0,
+      "Precision": 0.188,
+      "Recall": 0.0838537020517395,
+      "Lift": 1.61787332738626
+    },
+    {
+      "Dataset": "Validation",
+      "Method": "Logistic Regression",
+      "Contact_Budget": 1000.0,
+      "TP": 381.0,
+      "FP": 619.0,
+      "FN": 1861.0,
+      "TN": 16433.0,
+      "Precision": 0.381,
+      "Recall": 0.169937555753791,
+      "Lift": 3.27877520071365
+    },
+    {
+      "Dataset": "Test",
+      "Method": "State Rule",
+      "Contact_Budget": 1000.0,
+      "TP": 58.0,
+      "FP": 942.0,
+      "FN": 963.0,
+      "TN": 17331.0,
+      "Precision": 0.058,
+      "Recall": 0.0568070519098923,
+      "Lift": 1.09603525954946
+    },
+    {
+      "Dataset": "Test",
+      "Method": "Logistic Regression",
+      "Contact_Budget": 1000.0,
+      "TP": 133.0,
+      "FP": 867.0,
+      "FN": 888.0,
+      "TN": 17406.0,
+      "Precision": 0.133,
+      "Recall": 0.13026444662096,
+      "Lift": 2.5133222331048
+    }
+  ],
+  "calibration": [
+    {
+      "Method": "Constant Training Risk",
+      "Brier_Score": 0.0507892667340385,
+      "Average_Predicted_Risk": 0.078832797760962,
+      "Actual_Rate": 0.0529180055975951
+    },
+    {
+      "Method": "State Rule",
+      "Brier_Score": 0.052244535553079,
+      "Average_Predicted_Risk": 0.0742330512532153,
+      "Actual_Rate": 0.0529180055975951
+    },
+    {
+      "Method": "Original Logistic Regression",
+      "Brier_Score": 0.0491121559519566,
+      "Average_Predicted_Risk": 0.0401282891143668,
+      "Actual_Rate": 0.0529180055975951
+    },
+    {
+      "Method": "Recalibrated Logistic Regression",
+      "Brier_Score": 0.0490718708884706,
+      "Average_Predicted_Risk": 0.062433058438455,
+      "Actual_Rate": 0.0529180055975951
+    }
+  ],
+  "sentiment": [
+    {
+      "Method": "Gemini AI",
+      "Accuracy": 0.857142857142857,
+      "Macro_F1": 0.691437081161579,
+      "Negative_Recall": 0.813953488372093,
+      "Neutral_Recall": 0.285714285714286,
+      "Positive_Recall": 0.979166666666667
+    },
+    {
+      "Method": "TF-IDF logistic regression",
+      "Accuracy": 0.836734693877551,
+      "Macro_F1": 0.642616642616643,
+      "Negative_Recall": 0.767441860465116,
+      "Neutral_Recall": 0.142857142857143,
+      "Positive_Recall": 1.0
+    },
+    {
+      "Method": "Portuguese word-list",
+      "Accuracy": 0.428571428571429,
+      "Macro_F1": 0.362704071692967,
+      "Negative_Recall": 0.0930232558139535,
+      "Neutral_Recall": 0.714285714285714,
+      "Positive_Recall": 0.6875
+    },
+    {
+      "Method": "Majority baseline",
+      "Accuracy": 0.489795918367347,
+      "Macro_F1": 0.219178082191781,
+      "Negative_Recall": 0.0,
+      "Neutral_Recall": 0.0,
+      "Positive_Recall": 1.0
+    }
+  ],
+  "themes": [
+    {
+      "Theme": "Delivery",
+      "Reviews": 15023.0,
+      "Share_Percent": 38.61,
+      "Average_Sentiment": 78.67,
+      "Positive": 11571.0,
+      "Neutral": 692.0,
+      "Negative": 2760.0,
+      "Negative_Percent": 18.37
+    },
+    {
+      "Theme": "Purchase_Experience",
+      "Reviews": 7437.0,
+      "Share_Percent": 19.11,
+      "Average_Sentiment": 78.92,
+      "Positive": 5775.0,
+      "Neutral": 255.0,
+      "Negative": 1407.0,
+      "Negative_Percent": 18.92
+    },
+    {
+      "Theme": "Product_Quality",
+      "Reviews": 3951.0,
+      "Share_Percent": 10.15,
+      "Average_Sentiment": 71.72,
+      "Positive": 2730.0,
+      "Neutral": 232.0,
+      "Negative": 989.0,
+      "Negative_Percent": 25.03
+    },
+    {
+      "Theme": "Order_Accuracy",
+      "Reviews": 3128.0,
+      "Share_Percent": 8.04,
+      "Average_Sentiment": 17.39,
+      "Positive": 191.0,
+      "Neutral": 245.0,
+      "Negative": 2692.0,
+      "Negative_Percent": 86.06
+    },
+    {
+      "Theme": "Customer_Service",
+      "Reviews": 1607.0,
+      "Share_Percent": 4.13,
+      "Average_Sentiment": 49.57,
+      "Positive": 716.0,
+      "Neutral": 83.0,
+      "Negative": 808.0,
+      "Negative_Percent": 50.28
+    },
+    {
+      "Theme": "Price_Value",
+      "Reviews": 1288.0,
+      "Share_Percent": 3.31,
+      "Average_Sentiment": 70.6,
+      "Positive": 897.0,
+      "Neutral": 93.0,
+      "Negative": 298.0,
+      "Negative_Percent": 23.14
+    }
+  ],
+  "labels": [
+    {
+      "Final_Label": "Positive",
+      "Reviews": 48.0,
+      "Percentage": 48.0
+    },
+    {
+      "Final_Label": "Negative",
+      "Reviews": 43.0,
+      "Percentage": 43.0
+    },
+    {
+      "Final_Label": "Neutral",
+      "Reviews": 7.0,
+      "Percentage": 7.0
+    },
+    {
+      "Final_Label": "Unclassifiable",
+      "Reviews": 2.0,
+      "Percentage": 2.0
+    }
+  ],
+  "segments": [
+    {
+      "name": "Loyal",
+      "customers": 2801,
+      "spending": 260.05,
+      "sales_share": 5.51
+    },
+    {
+      "name": "Recent high-value",
+      "customers": 5407,
+      "spending": 362.34,
+      "sales_share": 14.82
+    },
+    {
+      "name": "Recent standard",
+      "customers": 17347,
+      "spending": 70.9,
+      "sales_share": 9.3
+    },
+    {
+      "name": "Older high-value",
+      "customers": 16252,
+      "spending": 349.99,
+      "sales_share": 43.02
+    },
+    {
+      "name": "Older standard",
+      "customers": 51543,
+      "spending": 70.13,
+      "sales_share": 27.34
+    }
+  ],
+  "category_preview": [
+    {
+      "category": "Bed, bath & table",
+      "orders": 9037,
+      "late_rate": 8.91,
+      "actual_days": 13.06,
+      "rating": 4.02
+    },
+    {
+      "category": "Health & beauty",
+      "orders": 8564,
+      "late_rate": 9.03,
+      "actual_days": 12.12,
+      "rating": 4.24
+    },
+    {
+      "category": "Sports & leisure",
+      "orders": 7435,
+      "late_rate": 7.83,
+      "actual_days": 12.28,
+      "rating": 4.25
+    },
+    {
+      "category": "Office furniture",
+      "orders": 1239,
+      "late_rate": 9.28,
+      "actual_days": 20.75,
+      "rating": 3.66,
+      "freight": 53.49,
+      "negative_rate": 21.56
+    },
+    {
+      "category": "Audio",
+      "orders": 342,
+      "late_rate": 13.16,
+      "actual_days": null,
+      "rating": null
+    },
+    {
+      "category": "Men’s fashion",
+      "orders": 106,
+      "late_rate": 4.72,
+      "actual_days": null,
+      "rating": 3.82,
+      "negative_rate": 22.86
+    }
+  ],
+  "weights": [
+    {
+      "group": "Up to 0.5 kg",
+      "orders": 37977,
+      "freight": 16.08,
+      "actual_days": 11.95,
+      "late_rate": 7.83,
+      "negative_rate": 11.57
+    },
+    {
+      "group": "0.5–1 kg",
+      "orders": 16521,
+      "freight": 18.97,
+      "actual_days": 12.41,
+      "late_rate": 7.74,
+      "negative_rate": 11.66
+    },
+    {
+      "group": "1–5 kg",
+      "orders": 27009,
+      "freight": 23.16,
+      "actual_days": 12.85,
+      "late_rate": 8.43,
+      "negative_rate": 12.76
+    },
+    {
+      "group": "5–10 kg",
+      "orders": 7539,
+      "freight": 33.3,
+      "actual_days": 13.62,
+      "late_rate": 8.4,
+      "negative_rate": 12.8
+    },
+    {
+      "group": "10–20 kg",
+      "orders": 3863,
+      "freight": 50.82,
+      "actual_days": 14.84,
+      "late_rate": 10.28,
+      "negative_rate": 17.19
+    },
+    {
+      "group": "Over 20 kg",
+      "orders": 1204,
+      "freight": 105.48,
+      "actual_days": 15.67,
+      "late_rate": 10.55,
+      "negative_rate": 22.03
+    }
+  ]
+}

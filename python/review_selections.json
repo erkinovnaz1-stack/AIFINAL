@@ -1,0 +1,392 @@
+[
+  {
+    "sample": "R001",
+    "hash": "54786e3332c30e50c6fcdbf60d99274066d7f8d8dca7c902f26ea4e9c4e10c76",
+    "text": "The customer was pleased with the assistance received online and over the phone.",
+    "sentiment": "Positive",
+    "themes": [
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R002",
+    "hash": "23c031ec8bb88d527b76c6003057719ff5276261803a9ab24e4a391d6e6cde46",
+    "text": "The item did not work and the customer suspected a defect.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R004",
+    "hash": "4b3932cb410372039e6403c3b5cc95ce886ff0b158db96041869e69947553dbe",
+    "text": "The customer had paid more than three weeks earlier and was still waiting for delivery information.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R006",
+    "hash": "e7cb235aabd3f83be30f06aa19901ec8a7f7af076b1864b7ba2838dfdebfc34b",
+    "text": "The customer expressed satisfaction with the purchase.",
+    "sentiment": "Positive",
+    "themes": [
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R008",
+    "hash": "2fefd248cf76e7df57af80f96e92c89e0510a9f9443d1a5a4565e7db37016cbe",
+    "text": "The customer praised both the product and the quick delivery.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R009",
+    "hash": "fac2a21b62a2a8d5fc289f81c28622a23c02b47a59e3947ed38f7b92c2ab4f31",
+    "text": "The customer recommended the product and found it easy to assemble.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R003",
+    "hash": "a242e943fa816c4350dfda2dde4d358c31984d78d6891b89fd557b5d7acb8e4e",
+    "text": "The promised delivery was missed, and the customer had not received an explanation.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R005",
+    "hash": "80534032f37ddb81ec229d64bce2a1fec9cad76cb67b78317cd94bb891989e56",
+    "text": "The customer expected embroidery rather than the stitched fabric they received.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R007",
+    "hash": "4fc605d66aded260f4d01ea84693a24490c86931dde1c67ad0160173dfb99538",
+    "text": "The customer liked the gold-colored item but was disappointed with the silver-colored one after washing and using it.",
+    "sentiment": "Neutral",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R010",
+    "hash": "ac762f6f4b91a9c82cfa10bc0885cd7390d8ccc50827009ef13ab187150e34f6",
+    "text": "The customer found the listing title potentially misleading about whether the item was genuine.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R011",
+    "hash": "c9122a57fa473d5afae981b8992349ca325ea1d522289b45180f164134f7b357",
+    "text": "The order had a delivery problem, but the customer appreciated the team’s efforts to resolve it.",
+    "sentiment": "Neutral",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R012",
+    "hash": "eab4c28ded314886fee45fc5d333113d0fc56203281176975257934999ec8fb5",
+    "text": "The customer found the item practical for cleaning.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R014",
+    "hash": "29535c7fde23cace2fae2ed6c96c0835c76af29f1ac526792abc3753afa54398",
+    "text": "After several unsuccessful attempts to contact support about delivery, the customer asked for a refund.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R015",
+    "hash": "a09c837e7b790726348efeafcefda60ae1bea0882889d370d84650be6fdd4cf6",
+    "text": "Incorrect components prevented assembly, and the customer requested a solution.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy",
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R016",
+    "hash": "a79f4510a8a6f2bed60df77d6925b10daf17e2e83a5b515590f13c256bee1239",
+    "text": "The customer praised the service and reported arrival ahead of schedule.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R017",
+    "hash": "0550e0f3067e74b5249de488c9ad465de4db2f3cc40f2214662808677878a73c",
+    "text": "The customer was pleased with the entire purchasing and delivery experience.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R018",
+    "hash": "a54085065680b29cb760578cb8549787458ccb8c9ceae98b3beb91712488ebfe",
+    "text": "The item arrived early, and the customer liked the material.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R019",
+    "hash": "8aa1908693ecffcd5addf03768cf41c5ff2f783901421c30b9c486b0a3d8e732",
+    "text": "The faucet met the customer’s expectations.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R020",
+    "hash": "e7116a85fc6e251323392227a76f668e460162eeadfb96e3ba7be1625caf6cab",
+    "text": "The expected delivery date had passed, and the customer wanted an update.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R021",
+    "hash": "a23ec43581cefe82b28b0f7bf2af1bd7ba7daf9d8f9b7d0cd61e2901b2ac739a",
+    "text": "The customer was impressed with product quality.",
+    "sentiment": "Positive",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R022",
+    "hash": "bec7f8f47f0b023b08bfc78576a5e13835ee88ffca62ee189b40dda2a2a039b8",
+    "text": "The backpack was too small for books, so the customer requested a return and refund.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R023",
+    "hash": "ebfd888628076b60b2806618e58d1f0a0c89f1b90694f7826c630046ce89e166",
+    "text": "An item was missing, and the customer was concerned about the lack of a response.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R024",
+    "hash": "5616616b0bb77175fb8b9372c56c1c17547a7f2b3b7ab72484fea651b1e930d8",
+    "text": "The mirror arrived damaged, and the customer wanted return instructions.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality",
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R025",
+    "hash": "9db04e8384d3e2a0ae732bb4fb5a30a84ed3b1250828856f18cef8177b03be47",
+    "text": "The customer reported that the purchase had not arrived.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R026",
+    "hash": "9f2fada5d9d629cf22e0b65343fbd29439766db9b627df7ea98d7a9386fef622",
+    "text": "The customer reported poor quality and a broken carrying case.",
+    "sentiment": "Negative",
+    "themes": [
+      "Product quality"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R027",
+    "hash": "fe559736820a905c37e0ac867f56693ee1f69c38bef2876d29623671fd5e06b1",
+    "text": "The customer praised the company’s attention to consumers.",
+    "sentiment": "Positive",
+    "themes": [
+      "Customer service"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R028",
+    "hash": "6c06799f5fec350b67700fae3d26cb8b42b4478b7492b3e90729f5c8950c5f06",
+    "text": "The customer received an entirely different product from the one ordered.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R029",
+    "hash": "7a564860f91b5fc0fdb51848403158ad3632f8523bef8a8ba18d3dd739ebfe7a",
+    "text": "Only the base of a two-part kit arrived; the customer was missing the main item.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R030",
+    "hash": "053e9dc00ce3856ab81d45ac9c765740469032c2996370f61d469b693e37e321",
+    "text": "The customer complained that the promised delivery deadline was not met.",
+    "sentiment": "Negative",
+    "themes": [
+      "Delivery"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R031",
+    "hash": "95c896c8550a59e0b304d3df092bcb9f7a116c4b9f941491a18a7543628f7f7c",
+    "text": "The customer ordered two kits but received only one.",
+    "sentiment": "Negative",
+    "themes": [
+      "Order accuracy"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R032",
+    "hash": "01245436113e925e96919b756e4348e100b2bddb0cd54639d35cb17094e68e6e",
+    "text": "The customer described the purchase experience as satisfactory.",
+    "sentiment": "Positive",
+    "themes": [
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R033",
+    "hash": "0c2bd108f62b20877caf1f77ee8922830da9e1d60d0deabf7e59b1bc15b5a122",
+    "text": "The item differed from its listing photo but served the same purpose.",
+    "sentiment": "Neutral",
+    "themes": [
+      "Order accuracy",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R034",
+    "hash": "d196a4a69e506a49db0acdc8af7a5543709163f1366dec43fad1169e0b639f65",
+    "text": "The customer considered the purchase good value for money.",
+    "sentiment": "Positive",
+    "themes": [
+      "Price & value"
+    ],
+    "rating": null,
+    "category": null
+  },
+  {
+    "sample": "R035",
+    "hash": "fd644320182d9414baf4a8420156fb52907ada9ef6aa71031038f83f89e6fd37",
+    "text": "The customer was pleased that the sealed item arrived on time.",
+    "sentiment": "Positive",
+    "themes": [
+      "Delivery",
+      "Purchase experience"
+    ],
+    "rating": null,
+    "category": null
+  }
+]
